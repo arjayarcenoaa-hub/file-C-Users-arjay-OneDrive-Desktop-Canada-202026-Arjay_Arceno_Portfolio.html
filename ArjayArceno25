@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arjay Arceno — Operations, Documentation &amp; Customer Experience</title>
+<meta name="description" content="Portfolio of Arjay Arceno: operations, documentation, and customer service leader with a CBP-recognized track record across cruise lines and remote-first companies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink-navy:#0e2033;
+    --deep-navy:#15304a;
+    --panel-navy:#193a58;
+    --paper:#eee6d3;
+    --paper-dim:#e4dac1;
+    --brass:#c69a3a;
+    --brass-bright:#e0b752;
+    --stamp-red:#9c3b2e;
+    --ink-text:#20221c;
+    --ink-soft:#4d5259;
+    --line:#c9bfa3;
+    --shadow: 0 18px 40px -20px rgba(10,20,30,0.45);
+    --radius: 4px;
+    --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+
+  body{
+    margin:0;
+    background:var(--ink-navy);
+    color:var(--paper);
+    font-family:var(--sans);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{color:inherit;}
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--brass-bright);
+    outline-offset:3px;
+  }
+
+  .wrap{
+    max-width:1080px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(14,32,51,0.86);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid rgba(198,154,58,0.25);
+  }
+  .nav-inner{
+    max-width:1080px;
+    margin:0 auto;
+    padding:16px 28px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .mark{
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:1.25rem;
+    letter-spacing:0.02em;
+    color:var(--paper);
+    text-decoration:none;
+  }
+  .mark span{color:var(--brass-bright);}
+  .nav-links{
+    display:flex;
+    gap:28px;
+    list-style:none;
+    margin:0; padding:0;
+  }
+  .nav-links a{
+    text-decoration:none;
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--paper-dim);
+    padding-bottom:3px;
+    border-bottom:1px solid transparent;
+    transition:border-color 0.2s ease, color 0.2s ease;
+  }
+  .nav-links a:hover{ color:var(--brass-bright); border-color:var(--brass-bright); }
+  .nav-toggle{ display:none; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:96px 0 88px;
+    background:
+      radial-gradient(1100px 420px at 85% -10%, rgba(198,154,58,0.16), transparent 60%),
+      linear-gradient(180deg, var(--ink-navy), #0b1b2b);
+    overflow:hidden;
+    border-bottom:1px solid rgba(198,154,58,0.2);
+  }
+  .hero::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image:
+      repeating-linear-gradient(0deg, rgba(238,230,211,0.035) 0px, rgba(238,230,211,0.035) 1px, transparent 1px, transparent 26px);
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative;
+    display:grid;
+    grid-template-columns:1.5fr 0.9fr;
+    gap:40px;
+    align-items:start;
+  }
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:0.75rem;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--brass-bright);
+    margin:0 0 18px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:26px; height:1px;
+    background:var(--brass-bright);
+    display:inline-block;
+  }
+  h1.name{
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:clamp(2.6rem, 6vw, 4.4rem);
+    line-height:1.02;
+    margin:0 0 20px;
+    color:var(--paper);
+  }
+  .role-line{
+    font-family:var(--serif);
+    font-style:italic;
+    font-weight:500;
+    font-size:clamp(1.05rem, 2vw, 1.35rem);
+    color:var(--brass-bright);
+    margin:0 0 22px;
+  }
+  .hero-copy{
+    max-width:52ch;
+    color:var(--paper-dim);
+    font-size:1.02rem;
+    margin:0 0 30px;
+  }
+  .hero-loc{
+    font-family:var(--mono);
+    font-size:0.8rem;
+    color:var(--paper-dim);
+    border-left:2px solid var(--brass);
+    padding-left:12px;
+    margin:0 0 34px;
+  }
+  .cta-row{ display:flex; gap:14px; flex-wrap:wrap; }
+  .btn{
+    font-family:var(--mono);
+    font-size:0.78rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    text-decoration:none;
+    padding:13px 22px;
+    border-radius:2px;
+    display:inline-block;
+    transition:transform 0.15s ease, background 0.2s ease, color 0.2s ease;
+  }
+  .btn-primary{
+    background:var(--brass-bright);
+    color:#1b2430;
+    font-weight:600;
+  }
+  .btn-primary:hover{ transform:translateY(-2px); background:#f0c869; }
+  .btn-ghost{
+    border:1px solid rgba(238,230,211,0.4);
+    color:var(--paper);
+  }
+  .btn-ghost:hover{ border-color:var(--brass-bright); color:var(--brass-bright); transform:translateY(-2px); }
+
+  /* ---------- STAMP (signature element) ---------- */
+  .stamp-wrap{
+    display:flex;
+    justify-content:center;
+    padding-top:6px;
+  }
+  .stamp{
+    width:220px; height:220px;
+  }
+  .stamp .ring{
+    fill:none;
+    stroke:var(--brass-bright);
+    stroke-width:1.4;
+  }
+  .stamp .ring-dash{
+    fill:none;
+    stroke:var(--brass-bright);
+    stroke-width:1;
+    stroke-dasharray:2 4;
+    opacity:0.75;
+  }
+  .stamp text{
+    fill:var(--brass-bright);
+    font-family:var(--mono);
+    letter-spacing:0.22em;
+  }
+  .stamp .stamp-year{
+    font-family:var(--serif);
+    font-size:22px;
+    fill:var(--paper);
+    letter-spacing:0;
+  }
+  .stamp .stamp-sub{
+    font-family:var(--mono);
+    font-size:7.4px;
+    fill:var(--paper-dim);
+    letter-spacing:0.14em;
+  }
+  .stamp .center-mark path{ stroke:var(--brass-bright); fill:none; stroke-width:1.3; }
+
+  /* ---------- SECTIONS ---------- */
+  section{ padding:80px 0; }
+  .section-head{
+    display:flex;
+    align-items:baseline;
+    gap:16px;
+    margin-bottom:38px;
+  }
+  .section-num{
+    font-family:var(--mono);
+    color:var(--brass);
+    font-size:0.85rem;
+  }
+  h2.section-title{
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:clamp(1.6rem, 3vw, 2.1rem);
+    margin:0;
+    color:var(--paper);
+  }
+  .section-title em{
+    font-style:italic;
+    color:var(--brass-bright);
+    font-weight:500;
+  }
+  .section-rule{
+    flex:1;
+    height:1px;
+    background:linear-gradient(90deg, rgba(198,154,58,0.5), transparent);
+  }
+
+  /* PAPER CARD */
+  .paper{
+    background:var(--paper);
+    color:var(--ink-text);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+  }
+
+  /* ABOUT */
+  .about-card{
+    padding:38px 42px;
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:34px;
+    align-items:start;
+  }
+  .about-card .initials{
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:3rem;
+    color:var(--stamp-red);
+    border:2px solid var(--stamp-red);
+    border-radius:50%;
+    width:88px; height:88px;
+    display:flex; align-items:center; justify-content:center;
+    transform:rotate(-6deg);
+    opacity:0.9;
+  }
+  .about-text p{ margin:0 0 14px; color:var(--ink-text); }
+  .about-text p:last-child{ margin-bottom:0; }
+  .about-text strong{ color:var(--stamp-red); }
+
+  /* EXPERIENCE — voyage log */
+  .voyage{
+    position:relative;
+    padding-left:34px;
+  }
+  .voyage::before{
+    content:"";
+    position:absolute;
+    left:8px; top:6px; bottom:6px;
+    width:1px;
+    background-image:linear-gradient(var(--brass) 60%, transparent 0%);
+    background-size:1px 10px;
+    background-repeat:repeat-y;
+    opacity:0.55;
+  }
+  .entry{
+    position:relative;
+    margin-bottom:26px;
+  }
+  .entry::before{
+    content:"";
+    position:absolute;
+    left:-34px; top:8px;
+    width:11px; height:11px;
+    background:var(--brass-bright);
+    border-radius:50%;
+    box-shadow:0 0 0 4px rgba(198,154,58,0.18);
+  }
+  .entry-card{
+    padding:26px 30px;
+  }
+  .entry-top{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    flex-wrap:wrap;
+    align-items:baseline;
+    margin-bottom:8px;
+  }
+  .entry-role{
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:1.18rem;
+    color:var(--ink-text);
+  }
+  .entry-date{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.08em;
+    color:var(--stamp-red);
+    text-transform:uppercase;
+    border:1px solid var(--stamp-red);
+    padding:3px 9px;
+    border-radius:2px;
+    white-space:nowrap;
+  }
+  .entry-org{
+    font-family:var(--mono);
+    font-size:0.85rem;
+    color:var(--ink-soft);
+    margin-bottom:12px;
+  }
+  .entry-desc{ margin:0; color:var(--ink-text); font-size:0.96rem; }
+  .entry-desc ul{ margin:10px 0 0; padding-left:18px; }
+  .entry-desc li{ margin-bottom:6px; }
+
+  /* AWARDS */
+  .awards-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:26px;
+  }
+  .award-card{
+    background:var(--deep-navy);
+    border:1px solid rgba(198,154,58,0.35);
+    border-radius:var(--radius);
+    padding:30px;
+    display:flex;
+    gap:22px;
+    align-items:center;
+  }
+  .award-seal{ flex:0 0 auto; width:74px; height:74px; }
+  .award-seal .ring{ fill:none; stroke:var(--brass-bright); stroke-width:2; }
+  .award-seal text{ fill:var(--brass-bright); font-family:var(--mono); }
+  .award-body .award-title{
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:1.05rem;
+    color:var(--paper);
+    margin:0 0 6px;
+  }
+  .award-body .award-meta{
+    font-family:var(--mono);
+    font-size:0.75rem;
+    color:var(--brass-bright);
+    margin:0 0 8px;
+    letter-spacing:0.04em;
+  }
+  .award-body p{ margin:0; color:var(--paper-dim); font-size:0.9rem; }
+
+  /* CREDENTIALS grid */
+  .cred-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:20px;
+  }
+  .cred-card{
+    padding:22px 22px 24px;
+    position:relative;
+  }
+  .cred-card::after{
+    content:"VERIFIED";
+    position:absolute;
+    top:14px; right:14px;
+    font-family:var(--mono);
+    font-size:0.55rem;
+    letter-spacing:0.14em;
+    color:var(--stamp-red);
+    border:1px solid var(--stamp-red);
+    padding:2px 6px;
+    border-radius:2px;
+    opacity:0.55;
+    transform:rotate(4deg);
+  }
+  .cred-name{
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:1rem;
+    color:var(--ink-text);
+    margin:0 0 6px;
+    padding-right:70px;
+  }
+  .cred-issuer{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    color:var(--ink-soft);
+    margin:0 0 4px;
+  }
+  .cred-date{
+    font-family:var(--mono);
+    font-size:0.7rem;
+    color:var(--stamp-red);
+  }
+
+  /* SKILLS manifest */
+  .manifest{
+    background:var(--deep-navy);
+    border:1px solid rgba(198,154,58,0.3);
+    border-radius:var(--radius);
+    padding:34px 38px;
+  }
+  .manifest-cols{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px 50px;
+  }
+  .manifest-group h3{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--brass-bright);
+    margin:0 0 14px;
+    border-bottom:1px solid rgba(198,154,58,0.3);
+    padding-bottom:8px;
+  }
+  .tag-list{
+    list-style:none;
+    margin:0; padding:0;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+  .tag-list li{
+    font-family:var(--sans);
+    font-size:0.82rem;
+    color:var(--paper);
+    background:rgba(238,230,211,0.06);
+    border:1px solid rgba(198,154,58,0.25);
+    padding:6px 12px;
+    border-radius:2px;
+  }
+
+  /* EDUCATION */
+  .edu-row{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+  }
+  .edu-card{
+    flex:1 1 260px;
+    padding:24px 26px;
+  }
+  .edu-card .degree{
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:1.02rem;
+    color:var(--ink-text);
+    margin:0 0 6px;
+  }
+  .edu-card .school{
+    font-family:var(--mono);
+    font-size:0.78rem;
+    color:var(--ink-soft);
+  }
+
+  /* CONTACT */
+  .contact-card{
+    padding:44px 46px;
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:36px;
+  }
+  .contact-copy h2{
+    font-family:var(--serif);
+    font-size:1.7rem;
+    margin:0 0 14px;
+    color:var(--ink-text);
+  }
+  .contact-copy p{ color:var(--ink-text); margin:0 0 10px; max-width:44ch; }
+  .contact-form-list{
+    list-style:none;
+    margin:0; padding:0;
+    font-family:var(--mono);
+    font-size:0.85rem;
+  }
+  .contact-form-list li{
+    display:flex;
+    justify-content:space-between;
+    padding:12px 0;
+    border-bottom:1px dashed var(--line);
+    color:var(--ink-text);
+  }
+  .contact-form-list li:last-child{ border-bottom:none; }
+  .contact-form-list span.label{ color:var(--ink-soft); }
+  .contact-form-list a{ text-decoration:none; color:var(--stamp-red); font-weight:600; }
+  .contact-form-list a:hover{ text-decoration:underline; }
+
+  footer{
+    padding:34px 0 50px;
+    text-align:center;
+    font-family:var(--mono);
+    font-size:0.72rem;
+    color:var(--paper-dim);
+    opacity:0.7;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 860px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .stamp-wrap{ justify-content:flex-start; padding-top:20px; }
+    .stamp{ width:150px; height:150px; }
+    .awards-grid{ grid-template-columns:1fr; }
+    .cred-grid{ grid-template-columns:1fr 1fr; }
+    .manifest-cols{ grid-template-columns:1fr; }
+    .about-card{ grid-template-columns:1fr; }
+    .contact-card{ grid-template-columns:1fr; }
+    .nav-links{ display:none; }
+  }
+  @media (max-width: 560px){
+    .cred-grid{ grid-template-columns:1fr; }
+    .wrap{ padding:0 18px; }
+    .about-card, .entry-card, .contact-card{ padding:24px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="mark">A<span>.</span>A<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#credentials">Credentials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Operations · Documentation · Customer Experience</p>
+      <h1 class="name">Arjay Arceno</h1>
+      <p class="role-line">Operations &amp; Customer Service Manager</p>
+      <p class="hero-copy">Over ten years leading operations, documentation, and customer service teams — from cruise ship manifests and port clearance to remote-first business operations. Known for building calm, compliant, people-first systems under pressure.</p>
+      <p class="hero-loc">CURRENT — DUMAGUETE, PHILIPPINES &nbsp;→&nbsp; RELOCATING — REVELSTOKE, BC, CANADA</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#experience">View Experience</a>
+        <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+    <div class="stamp-wrap">
+      <svg class="stamp" viewBox="0 0 220 220" aria-label="U.S. Customs and Border Protection recognition seal, Best Documentation Manager, 2023 and 2024">
+        <circle class="ring" cx="110" cy="110" r="100"/>
+        <circle class="ring-dash" cx="110" cy="110" r="86"/>
+        <path id="topArc" d="M 30 110 A 80 80 0 0 1 190 110" fill="none"/>
+        <path id="botArc" d="M 190 112 A 80 80 0 0 1 30 112" fill="none"/>
+        <text font-size="9.5">
+          <textPath href="#topArc" startOffset="50%" text-anchor="middle">BEST DOCUMENTATION MANAGER</textPath>
+        </text>
+        <text font-size="9.5">
+          <textPath href="#botArc" startOffset="50%" text-anchor="middle">U.S. CBP · JUNEAU, ALASKA</textPath>
+        </text>
+        <g class="center-mark" transform="translate(110,100)">
+          <path d="M -14 6 L 0 -14 L 14 6 M -10 6 L 10 6 M 0 -14 L 0 20"/>
+        </g>
+        <text class="stamp-year" x="110" y="140" text-anchor="middle">2023 &amp; 2024</text>
+        <text class="stamp-sub" x="110" y="154" text-anchor="middle" letter-spacing="1">TWO CONSECUTIVE YEARS</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+
+  <section id="about">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2 class="section-title">About</h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="paper about-card">
+      <div class="initials">AA</div>
+      <div class="about-text">
+        <p>I've spent over a decade at the intersection of <strong>operations, documentation, and customer care</strong> — first at sea, and now leading remote-first teams. My work has always centered on the same idea: systems run best when the people inside them are treated with respect, and paperwork is only useful when it's accurate.</p>
+        <p>As a <strong>Documentation Manager with Holland America Line</strong>, I worked daily with guests, crew, immigration authorities, customs officials, and local government agencies — handling confidential documentation and travel requirements across cultures and languages. That work was recognized twice by <strong>U.S. Customs and Border Protection</strong>, who named me Best Documentation Manager in both 2023 and 2024.</p>
+        <p>Today, as an <strong>Operations and Customer Service Manager</strong>, I lead administrative systems, HR functions, and customer experience strategy for a distributed team spanning the Philippines and the United States. I'm currently planning a move to <strong>Revelstoke, British Columbia</strong>, and looking for an LMIA-supported opportunity where I can put that same care into practice in Canada.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Voyage <em>Log</em> — Experience</h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="voyage">
+
+      <div class="entry">
+        <div class="paper entry-card">
+          <div class="entry-top">
+            <span class="entry-role">Operations &amp; Customer Service Manager</span>
+            <span class="entry-date">May 2025 — Present</span>
+          </div>
+          <div class="entry-org">MAKS Enterprises LLC (WorkMate.Pro) · Dumaguete Office, Philippines · Remote, reporting to U.S. headquarters</div>
+          <p class="entry-desc">Serve as primary liaison between the Philippines office and U.S. headquarters, leading operations, administrative systems, and HR functions while overseeing the customer service department end to end.</p>
+          <ul class="entry-desc">
+            <li>Lead office operations, budgeting, procurement, and cross-functional process improvement</li>
+            <li>Own documentation control, records compliance, and Independent Contractor agreements</li>
+            <li>Prepare bi-weekly KPI and executive performance reports for leadership</li>
+            <li>Oversee CRM and HubSpot automation, Meta Business Suite, and Google Business accounts</li>
+            <li>Supervise CSR scheduling, coaching, quality assurance, and online reputation management (Google, Trustpilot, Shopper Approved)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="paper entry-card">
+          <div class="entry-top">
+            <span class="entry-role">Documentation Manager</span>
+            <span class="entry-date">2023 — 2024 Seasons</span>
+          </div>
+          <div class="entry-org">Holland America Line · Alaska cruise seasons (Eurodam &amp; Zaandam)</div>
+          <p class="entry-desc">Managed confidential guest and crew documentation while liaising with port agents, immigration officials, customs authorities, and local government agencies.</p>
+          <ul class="entry-desc">
+            <li>Maintained guest and crew manifests and port clearance documentation</li>
+            <li>Coordinated landing manifests and customs paperwork with freight forwarders and logistics teams</li>
+            <li>Recognized by U.S. Customs and Border Protection for superior documentation, presentation, and communication — two years running</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="paper entry-card">
+          <div class="entry-top">
+            <span class="entry-role">Supervisor, Guest Services &amp; Embarkation</span>
+            <span class="entry-date">Earlier Sea Service</span>
+          </div>
+          <div class="entry-org">Dream Cruises &amp; Star Cruises</div>
+          <p class="entry-desc">Supervised embarkation and clearance operations, overseeing daily processes for ship clearance while liaising with port agents and authorities.</p>
+          <ul class="entry-desc">
+            <li>Verified passenger travel documents and supervised check-in and boarding</li>
+            <li>Monitored passenger flow and conducted training for multicultural crew teams</li>
+            <li>Trusted to act on the manager's behalf across two fleets and multiple contracts</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="paper entry-card">
+          <div class="entry-top">
+            <span class="entry-role">Customer Service Representative</span>
+            <span class="entry-date">Foundational Years</span>
+          </div>
+          <div class="entry-org">Concentrix · Convergys · Teleperformance · Genpact</div>
+          <p class="entry-desc">Built a customer-service foundation resolving inquiries and technical issues for major telecom and banking accounts, including AT&amp;T and Optus, before moving into supervisory and shipboard roles.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="awards">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Recognition &amp; <em>Awards</em></h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="awards-grid">
+      <div class="award-card">
+        <svg class="award-seal" viewBox="0 0 80 80" aria-hidden="true">
+          <circle class="ring" cx="40" cy="40" r="34"/>
+          <circle class="ring" cx="40" cy="40" r="26" opacity="0.5"/>
+          <text x="40" y="45" text-anchor="middle" font-size="15" font-weight="600">'24</text>
+        </svg>
+        <div class="award-body">
+          <p class="award-title">Best Documentation Manager — 2024</p>
+          <p class="award-meta">U.S. Customs &amp; Border Protection · Juneau, AK</p>
+          <p>Awarded for superior job performance — for the second year in a row — with all documentation, presentation, and communication during the 2024 Alaska cruise season aboard the Zaandam.</p>
+        </div>
+      </div>
+      <div class="award-card">
+        <svg class="award-seal" viewBox="0 0 80 80" aria-hidden="true">
+          <circle class="ring" cx="40" cy="40" r="34"/>
+          <circle class="ring" cx="40" cy="40" r="26" opacity="0.5"/>
+          <text x="40" y="45" text-anchor="middle" font-size="15" font-weight="600">'23</text>
+        </svg>
+        <div class="award-body">
+          <p class="award-title">Best Documentation Manager — 2023</p>
+          <p class="award-meta">U.S. Customs &amp; Border Protection · Juneau, AK</p>
+          <p>Awarded for superior job performance with all documentation, presentation, and communication during the 2023 Alaska cruise season aboard the Eurodam.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Certifications &amp; <em>Training</em></h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="cred-grid">
+      <div class="paper cred-card">
+        <p class="cred-name">Certified Lean Six Sigma Yellow Belt (Accredited)</p>
+        <p class="cred-issuer">Advanced Innovation Group Pro Excellence (AIGPE) · via Udemy</p>
+        <p class="cred-date">Issued May 23, 2026</p>
+      </div>
+      <div class="paper cred-card">
+        <p class="cred-name">STCW Basic Training Refresher</p>
+        <p class="cred-issuer">Safety, emergency response &amp; first aid</p>
+        <p class="cred-date">Maritime compliance training</p>
+      </div>
+      <div class="paper cred-card">
+        <p class="cred-name">Hotel Operations Leadership Training</p>
+        <p class="cred-issuer">Leadership development</p>
+        <p class="cred-date">Completed</p>
+      </div>
+      <div class="paper cred-card">
+        <p class="cred-name">Developing Supervisory Skills</p>
+        <p class="cred-issuer">Leadership development</p>
+        <p class="cred-date">Completed</p>
+      </div>
+      <div class="paper cred-card">
+        <p class="cred-name">Train the Trainer</p>
+        <p class="cred-issuer">Instructional &amp; coaching skills</p>
+        <p class="cred-date">Completed</p>
+      </div>
+      <div class="paper cred-card">
+        <p class="cred-name">Customer Experience Training</p>
+        <p class="cred-issuer">Service excellence program</p>
+        <p class="cred-date">Completed</p>
+      </div>
+      <div class="paper cred-card">
+        <p class="cred-name">Basic Soft Skills</p>
+        <p class="cred-issuer">Professional development</p>
+        <p class="cred-date">Completed</p>
+      </div>
+      <div class="paper cred-card">
+        <p class="cred-name">Note-Taking for Business Professionals</p>
+        <p class="cred-issuer">LinkedIn Learning</p>
+        <p class="cred-date">Completed</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Core <em>Manifest</em> — Skills</h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="manifest">
+      <div class="manifest-cols">
+        <div class="manifest-group">
+          <h3>Leadership &amp; Operations</h3>
+          <ul class="tag-list">
+            <li>Operations Management</li>
+            <li>Administrative Governance</li>
+            <li>Strategic Planning</li>
+            <li>Executive Reporting</li>
+            <li>Cross-Functional Leadership</li>
+            <li>HR Administration</li>
+            <li>Supervisory Leadership</li>
+          </ul>
+        </div>
+        <div class="manifest-group">
+          <h3>Documentation &amp; Compliance</h3>
+          <ul class="tag-list">
+            <li>Corporate Documentation</li>
+            <li>Records &amp; Compliance Management</li>
+            <li>Regulatory &amp; Port Documentation</li>
+            <li>Data Privacy Compliance</li>
+            <li>Business Ethics</li>
+            <li>Organizational Governance</li>
+          </ul>
+        </div>
+        <div class="manifest-group">
+          <h3>Customer Experience</h3>
+          <ul class="tag-list">
+            <li>Customer Experience Optimization</li>
+            <li>Quality Assurance</li>
+            <li>Team Coaching &amp; Onboarding</li>
+            <li>Reputation Management</li>
+            <li>Multicultural Communication</li>
+          </ul>
+        </div>
+        <div class="manifest-group">
+          <h3>Systems &amp; Analytics</h3>
+          <ul class="tag-list">
+            <li>CRM &amp; HubSpot Automation</li>
+            <li>Business Performance Analytics</li>
+            <li>Digital Workflow Systems</li>
+            <li>KPI Dashboards</li>
+            <li>Meta Business Suite</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-head">
+      <span class="section-num">06</span>
+      <h2 class="section-title">Education</h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="edu-row">
+      <div class="paper edu-card">
+        <p class="degree">Bachelor's Degree</p>
+        <p class="school">Polytechnic University of the Philippines</p>
+      </div>
+      <div class="paper edu-card">
+        <p class="degree">B.S. Industrial Engineering</p>
+        <p class="school">University of Perpetual Help System DALTA</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-head">
+      <span class="section-num">07</span>
+      <h2 class="section-title">Clearance &amp; <em>Contact</em></h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="paper contact-card">
+      <div class="contact-copy">
+        <h2>Let's work together.</h2>
+        <p>I'm relocating to Revelstoke, BC to reunite with my wife, and I'm seeking an LMIA-supported role where I can bring operations, documentation, and customer-care experience to a Canadian team.</p>
+        <p>Reach out any time — I respond quickly and I'm happy to share references, including CBP recognition letters and full contract history.</p>
+      </div>
+      <ul class="contact-form-list">
+        <li><span class="label">Email</span> <a href="mailto:arjayarceno.aa@gmail.com">arjayarceno.aa@gmail.com</a></li>
+        <li><span class="label">Phone</span> <a href="tel:+12506839233">+1 (250) 683-9233</a></li>
+        <li><span class="label">LinkedIn</span> <a href="https://www.linkedin.com/in/arjayarceno012587" target="_blank" rel="noopener">/in/arjayarceno012587</a></li>
+        <li><span class="label">Based in</span> <span>Dumaguete, Philippines</span></li>
+        <li><span class="label">Relocating to</span> <span>Revelstoke, BC, Canada</span></li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">Arjay Arceno · Operations, Documentation &amp; Customer Experience</div>
+</footer>
+
+</body>
+</html>
